@@ -1,0 +1,51 @@
+name: portalx
+description: Student Portal App
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  animated_text_kit: ^4.2.2
+  badges: ^3.0.3
+  cloud_firestore: ^4.17.0
+  cupertino_icons: ^1.0.6
+  dio: ^5.3.3
+  firebase_auth: ^4.20.0
+  firebase_core: ^2.30.0
+  firebase_storage: ^11.4.0
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.1.1
+  flutter_dotenv: ^5.1.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_riverpod: ^2.4.8
+  flutter_svg: ^2.0.10
+  google_fonts: ^6.1.0
+  http: ^1.1.0
+  intl: ^0.18.1
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.2.1
+  # Add these biometric packages
+  local_auth: ^2.1.7
+  flutter_secure_storage: ^9.1.2
+
+dev_dependencies:
+  flutter_lints: ^3.0.1
+  flutter_test:
+    sdk: flutter
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/logo.png"
+  
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - .env
